@@ -56,3 +56,5 @@ I'm a Computer Scientist apprentice with a strong interest in artificial intelli
 <!-- [LinkedIn](https://linkedin.com/in/your-profile) · [Email](mailto:you@example.com) -->
 
 <p align="center"><em>Thanks for stopping by!</em></p>
+
+PS: Ts is all larped!!!
