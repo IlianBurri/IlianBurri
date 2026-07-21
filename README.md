@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ilian Burri 👋</h1>
+<h1 align="center">Hi, I'm Ilian  👋</h1>
 
 <p align="center">
   Computer Scientist Apprentice · AI & Local-First Tech Enthusiast
