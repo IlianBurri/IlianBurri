@@ -54,6 +54,7 @@ I'm a Computer Scientist apprentice with a strong interest in artificial intelli
 
 <!-- Add your links below, e.g.: -->
 <!-- [LinkedIn](https://linkedin.com/in/your-profile) · [Email](mailto:you@example.com) -->
+https://www.linkedin.com/in/ilian-burri-069a33392/
 
 <p align="center"><em>Thanks for stopping by!</em></p>
 
